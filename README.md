@@ -12,4 +12,5 @@ Ensuite, chaque lancement depuis le raccourci vérifie GitHub et installe la nou
 
 ## Historique
 
+- 2026.12.18-1 : recadrage sur l'image ronde corrigé quand le fond autour du cercle est gris (et non noir) ; le petit repère triangulaire n'élargit plus le cadre.
 - 2026.12.16-1 : photos plus grandes dans le PDF (marges et espacements réduits).
