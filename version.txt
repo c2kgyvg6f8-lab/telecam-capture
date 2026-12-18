@@ -1,2 +1,6 @@
 version=2026.12.16-1
 sha256=c2fd5ae247f562f0acc254fdc518461621a84b8207cabe9bb87d5e6654bc3508
+runtime=py314-1
+runtime_file=runtime-py314.zip
+runtime_sha256=27672ed0b16ff79f18e334ee243e2c12370fcd80b526d6accbbcde2f696c187a
+launcher_sha256=373927ce066c145e36faf2641f84bbf2aa8d30b0ee9acc5078333c732777cfb4
